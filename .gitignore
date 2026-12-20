@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+node_modules/
+.venv/
+bin/
+*.exe
+*.pdb
+*.pem
+*.key
+lifeos_data.json
+lifeos_log.json
+.streamlit/secrets.toml
